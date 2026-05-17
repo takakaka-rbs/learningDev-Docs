@@ -1,0 +1,32 @@
+{
+  // エディタ基本設定
+  "editor.tabSize": 2,
+  "editor.insertSpaces": true,
+  "editor.formatOnSave": true,
+  "editor.wordWrap": "on",
+  "editor.rulers": [100],
+  "editor.minimap.enabled": false,
+
+  // ファイル設定
+  "files.encoding": "utf8",
+  "files.eol": "\n",
+  "files.trimTrailingWhitespace": true,
+  "files.insertFinalNewline": true,
+
+  // Markdown
+  "markdown.preview.breaks": true,
+  "[markdown]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode",
+    "editor.wordWrap": "on"
+  },
+
+  // Git
+  "git.autofetch": true,
+  "git.confirmSync": false,
+
+  // ターミナル
+  "terminal.integrated.defaultProfile.windows": "PowerShell",
+
+  // 推奨拡張機能のインストール確認を表示する
+  "extensions.ignoreRecommendations": false
+}
